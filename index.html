@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calendar app</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+</head>
+<body onLoad="showAlert(); setDateTime();">
+<div id="field">
+
+<div id="dag"></div>
+<div id="datum"></div>
+
+
+<div id="ItemList">
+
+
+<div id="item1">
+    <input type="checkbox" id="item1.1"> Item 1 <img src="Arrow.png" class="Dropdown" onCLick="hiddenToggle(0)">
+    
+    <div id="Subitems" data-id="0">
+    <p onClick="addTask(0)" id="subitemAdd"> Voeg een subitem toe:</p>
+
+
+    </div>
+</div>
+
+
+
+
+</div><div id="BottomElements">
+<div id="AddButton" onClick="addButton()"><h2 id="plusje">+</h2></div>
+    
+<div id="navbar">
+
+        <a id="DayList" href="index.html"><img src="Notebook.png" class="NavbarIcon"></a>
+        <a id="Notes" href="notes.html"><img src="Pen.png" class="NavbarIcon"></a>
+        <a id="Calendar" href="calendar.html"><img src="Calendar.png" class="NavbarIcon"></a>
+
+</div>
+</div>
+</div>
+</body>
+</html>
